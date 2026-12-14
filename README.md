@@ -16,6 +16,8 @@ Ward-Beck Systems M490F, 1978|11. Wiki page: [M490F on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [12 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1978 - M490F - 004.jpg](MANUALS/1978%20-%20M490F%20-%20004.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
